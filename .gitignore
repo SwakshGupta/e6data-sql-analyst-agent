@@ -3,4 +3,8 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.DS_Store
 logs/
+logs_phase1_baseline/
+theory/
+phases/

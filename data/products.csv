@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+PROD-001,ProBook Laptop 15,Electronics,1299.99
+PROD-002,UltraWide Monitor 34,Electronics,549.50
+PROD-003,Wireless Noise-Canceling Headphones,Electronics,299.00
+PROD-004,4K Webcam Studio,Electronics,179.99
+PROD-005,USB-C Docking Station,Electronics,219.00
+PROD-006,Smart Conference Speaker,Electronics,149.50
+PROD-007,Portable SSD 2TB,Electronics,189.00
+PROD-008,Cloud Analytics Suite,Software,499.00
+PROD-009,Team Collaboration Pro,Software,249.00
+PROD-010,Endpoint Security Shield,Software,129.00
+PROD-011,Automated Backup Vault,Software,89.00
+PROD-012,Project Tracker Enterprise,Software,349.00
+PROD-013,AI SQL Assistant License,Software,199.00
+PROD-014,Mechanical Keyboard,Accessories,139.99
+PROD-015,Ergonomic Wireless Mouse,Accessories,79.99
+PROD-016,Aluminum Laptop Stand,Accessories,59.50
+PROD-017,Braided USB-C Cable Pack,Accessories,24.99
+PROD-018,Privacy Screen Filter 15,Accessories,44.00
+PROD-019,Neoprene Laptop Sleeve,Accessories,34.50
+PROD-020,Ergonomic Mesh Chair,Office,399.00
+PROD-021,Standing Desk Converter,Office,279.00
+PROD-022,LED Desk Lamp,Office,64.99
+PROD-023,Acoustic Desk Divider,Office,119.00
+PROD-024,Whiteboard Starter Kit,Office,49.50
+PROD-025,Modular Cable Organizer,Office,29.99
